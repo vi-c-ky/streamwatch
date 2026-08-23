@@ -81,6 +81,10 @@ Alert fired                    ↑ t=503
 Root cause                     sensor_3 (87% contribution)
 ```
 
+Example run of the ensemble detector (CUSUM + EWMA) on a synthetic multi-sensor stream, from `03_streaming_demo.ipynb` — sensor traces, the combined anomaly score against the alert threshold, and where alerts fired:
+
+![StreamWatch ensemble detector: sensor traces, anomaly score, and alert firings](streamwatch_demo.png)
+
 ## Benchmark Results (NASA SMAP channel A-1)
 
 | Method | Precision | Recall | F1 |
